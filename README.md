@@ -44,3 +44,7 @@ Descarga la última versión oficial (.apk) desde **[GitHub Releases](https://gi
 ## Derechos
 
 © 2026 CalcBion. Todos los derechos reservados. Este repositorio se utiliza exclusivamente para la distribución oficial de versiones compiladas (APK) y actualizaciones de la aplicación.
+
+## Privacidad
+
+CalcBion no recopila datos personales ni usa rastreadores. Consulta la [Política de Privacidad](PRIVACY.md).
