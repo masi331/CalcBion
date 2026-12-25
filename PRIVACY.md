@@ -1,3 +1,7 @@
+<p align="right">
+  <strong>Español</strong> | <a href="PRIVACY.en.md">English</a>
+</p>
+
 # Política de Privacidad — CalcBion
 
 **Última actualización:** 25 de diciembre de 2026
